@@ -1,12 +1,11 @@
 ## Manifesto of the Free Production Movement
 
-**The basic manifesto:** in Russian, [free-production-manifesto.ru.md](free-production-manifesto.ru.md)
+**The basic manifesto:**
 
-**The version number:** 3.1
-
-**The translations:**
-
+* in Russian, [free-production-manifesto.ru.md](free-production-manifesto.ru.md)
 * in English, [free-production-manifesto.en.md](free-production-manifesto.en.md)
+
+**The version number:** 3.2
 
 ------------------------------------------------------------------
 
@@ -15,4 +14,4 @@ by anyone for any purpose, WITHOUT ANY CONDITIONS.
 
 Эта работа является ОБЩЕСТВЕННЫМ ДОСТОЯНИЕМ и может быть использована КАК ЕСТЬ, со всеми достоинствами и недостатками, полностью или частично, кем угодно и в каких угодно целях БЕЗ КАКИХ-ЛИБО ОГРАНИЧЕНИЙ.
 
-(0) 2015-2024
+(0) 2015-2026

@@ -2,7 +2,7 @@ Free Production - Свободное производство
 
 Free Production Movement - Движение за развитие свободного производства
 
-Free Production Foundation - Фонд развития свободного производства
+Free Production Foundation - Ассоциация развития свободного производства
 
 mode of production - способ производства
 
@@ -13,4 +13,3 @@ collaborative labor - совместный труд
 social appropriation - общественное присвоение
 
 social utility - общественная польза
-
